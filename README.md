@@ -28,7 +28,7 @@ An Omarchy shell plugin to control **OBSBOT Tiny 2** (`3564:fef8`) webcams nativ
 
 - **Omarchy `4.5+`** with Quickshell
 - **Host `python3`** (standard library only — no `pip` packages or native build step)
-- **Active-seat V4L2 device access**: Linux grants logged-in desktop sessions read/write access to `/dev/video*` automatically via `systemd-logind` `uaccess` ACLs — no `sudo`, udev rules, or root privileges required.
+- **Active-seat V4L2 device access**: Linux grants logged-in desktop sessions read/write access to `/dev/video*` automatically via `systemd-logind` `uaccess` ACLs — no elevated privileges or custom udev rules required.
 - **Camera-control only**: Opens only the V4L2 control interface (never requests video buffers or audio streams), so it coexists cleanly with OBS, browsers, and conferencing apps.
 
 ## Install
